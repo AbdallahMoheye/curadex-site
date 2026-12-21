@@ -29,7 +29,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://curadex.app/#org","name":"VersoHub","url":"https://versohub.net","email":"support@curadex.app","logo":"https://curadex.app/logo.png"},
-{"@type":"MobileApplication","name":"Curadex","operatingSystem":"Android","applicationCategory":"HealthApplication","inLanguage":"en","url":"https://curadex.app/en/","image":"https://curadex.app/logo.png","screenshot":["https://curadex.app/img/shot-1.webp","https://curadex.app/img/shot-2.webp","https://curadex.app/img/shot-3.webp"],"description":"Store lab results, scans and prescriptions for every family member, organise them by specialty, read reports with AI, and share them with your doctor.","publisher":{"@id":"https://curadex.app/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EGP","availability":"https://schema.org/PreOrder"}},
+{"@type":"MobileApplication","name":"Curadex","operatingSystem":"Android","applicationCategory":"HealthApplication","inLanguage":"en","url":"https://curadex.app/en/","image":"https://curadex.app/logo.png","screenshot":["https://curadex.app/img/shot-1.webp","https://curadex.app/img/shot-2.webp","https://curadex.app/img/shot-3.webp"],"description":"Store lab results, scans and prescriptions for every family member, organise them by specialty, read reports with AI, and share them with your doctor.","publisher":{"@id":"https://curadex.app/#org"}},
 {"@type":"FAQPage","inLanguage":"en","mainEntity":[
 {"@type":"Question","name":"Who operates Curadex?","acceptedAnswer":{"@type":"Answer","text":"Curadex is a VersoHub product, provided by Verso Hub for Cosmetics Trading in Egypt, as stated in the Terms of Use and Privacy Policy."}},
 {"@type":"Question","name":"Which platform will the app launch on?","acceptedAnswer":{"@type":"Answer","text":"The first launch is on Android via Google Play. No confirmed date or plan for an iOS version has been announced yet."}},
@@ -41,10 +41,12 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <img src="../logo.png" alt=""><b>Curadex</b>
-  <nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="../privacy.html#en">Privacy</a><a href="../terms.html#en">Terms</a><a href="../" class="lang" hreflang="ar">عربي</a></nav>
+  <nav aria-label="Main menu"><a href="#features">Features</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="../privacy.html#en">Privacy</a><a href="../terms.html#en">Terms</a><a href="../" class="lang" hreflang="ar" lang="ar">عربي</a></nav>
 </div></header>
+<main id="main">
 
 <section class="hero"><div class="wrap">
   <img class="logo" src="../logo.png" alt="Curadex logo" width="104" height="104">
@@ -69,7 +71,7 @@
     <div class="card"><img src="../person.png" alt=""><h3>Every family member</h3><p>A medical profile per person: blood type, chronic conditions, allergies, medicines, BMI and an emergency contact.</p></div>
     <div class="card"><img src="../heart.png" alt=""><h3>Blood pressure and sugar</h3><p>Log your readings and follow them with clear charts.</p></div>
     <div class="card"><img src="../capsule.png" alt=""><h3>Medicine and appointment reminders</h3><p>Alerts for doses and doctor visits, a day or a few hours ahead, as you choose.</p></div>
-    <div class="card"><img src="../calendar.png" alt=""><span class="tag-premium">Premium</span><h3>Share with your doctor</h3><p>Show your file on a clear screen, send a PDF report, or create a link you can revoke at any time. PDF and link sharing are part of Premium.</p></div>
+    <div class="card"><img src="../calendar.png" alt=""><span class="tag-premium">Premium</span><h3>Share with your doctor</h3><p>Show your file on a clear screen, send a PDF report, or create a 7-day link that anyone who has it can open and download; you can stop it sooner. PDF and link sharing are part of Premium.</p></div>
   </div>
   </section>
 
@@ -79,7 +81,7 @@
   <div class="grid steps">
     <div class="card"><span class="step-n">1</span><h3>Photograph or upload</h3><p>Photograph the lab result, scan or prescription, or upload it from your phone.</p></div>
     <div class="card"><span class="step-n">2</span><h3>Organise and review</h3><p>Each document is filed under the right person and specialty, and lab values are read by AI for you to check against the original.</p></div>
-    <div class="card"><span class="step-n">3</span><h3>Share with your doctor</h3><p>Show the summary on screen at the clinic, or send it as a PDF or a revocable link.</p></div>
+    <div class="card"><span class="step-n">3</span><h3>Share with your doctor</h3><p>Show the summary on screen at the clinic, or send it as a PDF or a link that ends after 7 days.</p></div>
   </div>
   </section>
 
@@ -113,6 +115,8 @@
   </div>
   </section>
 </div>
+
+</main>
 
 <footer><div class="wrap">
   © 2026 Curadex · <a href="../privacy.html#en">Privacy Policy</a><a href="../terms.html#en">Terms of Use</a><a href="../delete-account.html">Delete account</a><a href="mailto:support@curadex.app">support@curadex.app</a>

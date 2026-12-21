@@ -30,7 +30,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://curadex.app/#org","name":"VersoHub","url":"https://versohub.net","email":"support@curadex.app","logo":"https://curadex.app/logo.png"},
-{"@type":"MobileApplication","name":"Curadex","operatingSystem":"Android","applicationCategory":"HealthApplication","inLanguage":"ar","url":"https://curadex.app/","image":"https://curadex.app/logo.png","screenshot":["https://curadex.app/img/shot-1.webp","https://curadex.app/img/shot-2.webp","https://curadex.app/img/shot-3.webp"],"description":"احفظ التحاليل والأشعات والروشتات لكل أفراد العائلة، ونظّمها حسب التخصص، واقرأ نتائجها بالذكاء الاصطناعي، وشاركها مع طبيبك.","publisher":{"@id":"https://curadex.app/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EGP","availability":"https://schema.org/PreOrder"}},
+{"@type":"MobileApplication","name":"Curadex","operatingSystem":"Android","applicationCategory":"HealthApplication","inLanguage":"ar","url":"https://curadex.app/","image":"https://curadex.app/logo.png","screenshot":["https://curadex.app/img/shot-1.webp","https://curadex.app/img/shot-2.webp","https://curadex.app/img/shot-3.webp"],"description":"احفظ التحاليل والأشعات والروشتات لكل أفراد العائلة، ونظّمها حسب التخصص، واقرأ نتائجها بالذكاء الاصطناعي، وشاركها مع طبيبك.","publisher":{"@id":"https://curadex.app/#org"}},
 {"@type":"FAQPage","inLanguage":"ar","mainEntity":[
 {"@type":"Question","name":"من يشغّل Curadex؟","acceptedAnswer":{"@type":"Answer","text":"Curadex أحد منتجات VersoHub، ويُقدَّم من فيرسو هب لتجارة مستحضرات التجميل في مصر، كما هو مذكور في شروط الاستخدام وسياسة الخصوصية."}},
 {"@type":"Question","name":"على أي منصة سيتوفر التطبيق؟","acceptedAnswer":{"@type":"Answer","text":"الإطلاق الأول على Android عبر Google Play. لم يُعلن موعد أو خطة مؤكدة لنسخة iOS بعد."}},
@@ -42,10 +42,12 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="top"><div class="wrap">
   <img src="logo.png" alt=""><b>Curadex</b>
-  <nav><a href="#features">المميزات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="en/" class="lang" hreflang="en">EN</a></nav>
+  <nav aria-label="القائمة الرئيسية"><a href="#features">المميزات</a><a href="#how">كيف يعمل</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a><a href="privacy.html">الخصوصية</a><a href="terms.html">الشروط</a><a href="en/" class="lang" hreflang="en">EN</a></nav>
 </div></header>
+<main id="main">
 
 <section class="hero"><div class="wrap">
   <img class="logo" src="logo.png" alt="شعار Curadex" width="104" height="104">
@@ -70,7 +72,7 @@
     <div class="card"><img src="person.png" alt=""><h3>لكل أفراد العائلة</h3><p>ملف طبي لكل فرد: فصيلة الدم، الأمراض المزمنة، الحساسية، الأدوية، ومؤشر كتلة الجسم وجهة اتصال للطوارئ.</p></div>
     <div class="card"><img src="heart.png" alt=""><h3>الضغط والسكر</h3><p>سجّل قراءاتك وتابع تطورها برسوم بيانية واضحة.</p></div>
     <div class="card"><img src="capsule.png" alt=""><h3>تذكير بالأدوية والمواعيد</h3><p>تنبيهات لمواعيد الدواء ومواعيد الطبيب، قبلها بيوم أو بساعات حسب اختيارك.</p></div>
-    <div class="card"><img src="calendar.png" alt=""><span class="tag-premium">Premium</span><h3>المشاركة مع الطبيب</h3><p>اعرض ملفك على شاشة واضحة، أو أرسل تقرير PDF، أو أنشئ رابطًا يمكنك إيقافه في أي وقت. إرسال PDF والرابط ضمن خطة Premium.</p></div>
+    <div class="card"><img src="calendar.png" alt=""><span class="tag-premium">Premium</span><h3>المشاركة مع الطبيب</h3><p>اعرض ملفك على شاشة واضحة، أو أرسل تقرير PDF، أو أنشئ رابطًا لمدة 7 أيام يستطيع من يملكه فتح التقرير وتنزيله، ويمكنك إيقافه قبلها. إرسال PDF والرابط ضمن خطة Premium.</p></div>
   </div>
   </section>
 
@@ -80,7 +82,7 @@
   <div class="grid steps">
     <div class="card"><span class="step-n">1</span><h3>صوّر أو ارفع</h3><p>صوّر التحليل أو الأشعة أو الروشتة، أو ارفعها من ملفات هاتفك.</p></div>
     <div class="card"><span class="step-n">2</span><h3>نظّم وراجع</h3><p>يُحفظ كل مستند في ملف الفرد والتخصص المناسب، وتُقرأ قيم التحاليل بالذكاء الاصطناعي لتراجعها مقابل الأصل.</p></div>
-    <div class="card"><span class="step-n">3</span><h3>شارك مع طبيبك</h3><p>اعرض الملخص على الشاشة في العيادة، أو أرسله PDF أو رابطًا يمكنك إيقافه في أي وقت.</p></div>
+    <div class="card"><span class="step-n">3</span><h3>شارك مع طبيبك</h3><p>اعرض الملخص على الشاشة في العيادة، أو أرسله PDF أو رابطًا ينتهي بعد 7 أيام.</p></div>
   </div>
   </section>
 
@@ -114,6 +116,8 @@
   </div>
   </section>
 </div>
+
+</main>
 
 <footer><div class="wrap">
   © 2026 Curadex · <a href="privacy.html">سياسة الخصوصية</a><a href="terms.html">شروط الاستخدام</a><a href="delete-account.html">حذف الحساب</a><a href="mailto:support@curadex.app">support@curadex.app</a>
